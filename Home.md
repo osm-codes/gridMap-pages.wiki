@@ -1,2 +1,2 @@
 Welcome to the gridMap-pages wiki!
-Ver issue, posso documentar bun aqui
+Ver [Project Board](https://github.com/orgs/osm-codes/projects/2/views/5).
